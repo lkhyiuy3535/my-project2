@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волонтер Хаб - Разом ми сила</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin: 0; 
+            background-color: #fdfdfd; 
+            color: #2d3436; 
+        }
+
+        /* Шапка з яскравим акцентом */
+        header { 
+            background-color: #ff7675; 
+            color: white; 
+            padding: 40px 20px; 
+            text-align: center; 
+        }
+        
+        .container { 
+            max-width: 900px; 
+            margin: -30px auto 40px; 
+            background: white; 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+        }
+
+        /* Блок акцій */
+        .event-card {
+            border: 2px solid #fab1a0;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .event-img {
+            width: 150px;
+            height: 100px;
+            background: #dfe6e9;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        /* Форма реєстрації */
+        .form-section {
+            background: #f1f2f6;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .btn-submit {
+            background: #ff7675;
+            color: white;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-submit:hover { background: #d63031; }
+
+        footer { text-align: center; padding: 20px; color: #636e72; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Волонтер Хаб 🧡</h1>
+    <p>Твори добро разом із нами!</p>
+</header>
+
+<div class="container">
+    <h2>Поточні акції</h2>
+    
+    <div class="event-card">
+        <div class="event-img">📸 Фото притулку</div>
+        <div>
+            <h3>Допомога притулку тварин</h3>
+            <p>Збираємо корм та теплі ковдри для хвостиків. Приєднуйся цієї суботи!</p>
+            <a href="https://happy-paw.ua/ua/" target="_blank" style="color: #ff7675; font-weight: bold;">Детальніше про допомогу тваринам</a>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <h3>Стати волонтером</h3>
+        <p>Заповни анкету, і ми додамо тебе в наш чат!</p>
+        
+        <form action="#" method="get">
+            <label>Твоє ім'я:</label>
+            <input type="text" placeholder="Ім'я та Прізвище" required>
+
+            <label>Твій вік:</label>
+            <select>
+                <option>12-14 років</option>
+                <option>15-17 років</option>
+                <option>18+ років</option>
+            </select>
+
+            <label>Контакт в Telegram/Viber:</label>
+            <input type="text" placeholder="@username або номер телефону" required>
+
+            <label>Чим хочеш допомагати?</label>
+            <textarea rows="3" placeholder="Наприклад: дизайн, фізична допомога, організація..."></textarea>
+
+            <input type="submit" value="Надіслати заявку" class="btn-submit">
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Волонтерський Центр "Хаб". Практична робота 8 клас.</p>
+</footer>
+
+</body>
+</html>
